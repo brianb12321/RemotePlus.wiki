@@ -22,6 +22,7 @@ Console.WriteLine(data.Data.ToString());
 In order to build a data request, you must follow these steps:
 1. Create a class and implement `IDataRequest`
 2. Register the request into the global request store on the client
+
 We are going to build a data request that forces a user to select a file.
 ## 1. Create a class
 A request is just a class that implements the `IDataRequest` interface.
