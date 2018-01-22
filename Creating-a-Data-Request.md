@@ -120,7 +120,7 @@ namespace ClientTools
     }
 }
 ```
-# 2. Register the request into the global request store.
+## 2. Register the request into the global request store.
 In your client extension library's `Startup.cs` file, add the following lines of code:
 ``` csharp
 using RemotePlusClient.ExtensionSystem;
