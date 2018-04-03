@@ -67,7 +67,7 @@ namespace ClientTools
 * `Description` is what the request does. It is shown in the list of all registired requests in the request store.
 * `RequestData(RequestBuilder builder)` is called when the server requests data from the client. The `RequestBuilder` class contains all the data required to build a request.
 * `Update(string message)` is called when a server needs to update a request about a certain activity.
-* 'UpdateProperties()` is called when a user wants to update a request's settings and `ShowProperties` is true
+* `UpdateProperties()` is called when a user wants to update a request's settings and `ShowProperties` is true
 
 Here is when the request class is finished:
 ``` csharp
